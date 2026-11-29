@@ -1,0 +1,3 @@
+"NSLocationWhenInUseUsageDescription" = "Місцезнаходження потрібне, щоб розрахувати схід, захід сонця, місяць і солунарний час там, де ти полюєш.";
+"NSPhotoLibraryUsageDescription" = "Додай фото до журналу полювання.";
+"NSUserTrackingUsageDescription" = "Дозвіл покаже більш релевантну рекламу й збереже безкоштовні прогнози.";
