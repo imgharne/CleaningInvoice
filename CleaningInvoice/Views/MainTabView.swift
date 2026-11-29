@@ -55,7 +55,7 @@ struct MainTabView: View {
 }
 
 extension Document {
-    var clientName: String { BizStore.shared.client(clientID)?.name ?? L("No client") }
+    @MainActor var clientName: String { BizStore.shared.client(clientID)?.name ?? L("No client") }
 }
 
 /// One row in document lists.
