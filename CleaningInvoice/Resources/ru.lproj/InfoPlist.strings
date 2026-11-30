@@ -1,3 +1,3 @@
-"NSLocationWhenInUseUsageDescription" = "Местоположение нужно, чтобы рассчитать восход, закат, луну и солунарное время там, где ты охотишься.";
-"NSPhotoLibraryUsageDescription" = "Добавь фото в журнал охоты.";
-"NSUserTrackingUsageDescription" = "Разрешение покажет более релевантную рекламу и сохранит бесплатные прогнозы.";
+"CFBundleDisplayName" = "Clean Invoice";
+"NSPhotoLibraryUsageDescription" = "Добавляйте логотип и фото до/после в сметы и счета.";
+"NSUserTrackingUsageDescription" = "Разрешение показывает более релевантную рекламу и сохраняет бесплатную версию.";

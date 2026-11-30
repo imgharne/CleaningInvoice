@@ -1,3 +1,3 @@
-"NSLocationWhenInUseUsageDescription" = "Ta position sert à calculer les heures de lever et coucher du soleil, de la lune et les périodes solunaires là où tu chasses.";
-"NSPhotoLibraryUsageDescription" = "Ajoute une photo à ton journal de chasse.";
-"NSUserTrackingUsageDescription" = "Autoriser ceci affiche des pubs plus pertinentes et garde les prévisions gratuites disponibles.";
+"CFBundleDisplayName" = "Clean Invoice";
+"NSPhotoLibraryUsageDescription" = "Ajoute ton logo et des photos avant/après à tes devis et factures.";
+"NSUserTrackingUsageDescription" = "Autoriser ceci affiche des pubs plus pertinentes et garde la version gratuite disponible.";

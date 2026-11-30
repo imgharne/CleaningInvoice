@@ -1,3 +1,3 @@
-"NSLocationWhenInUseUsageDescription" = "Dein Standort wird genutzt, um Sonnenauf- und -untergang, Mond- und Solunarzeiten in deinem Revier zu berechnen.";
-"NSPhotoLibraryUsageDescription" = "Füge deinem Jagdtagebuch ein Foto hinzu.";
-"NSUserTrackingUsageDescription" = "Wenn du das erlaubst, siehst du relevantere Werbung und die kostenlosen Prognosen bleiben verfügbar.";
+"CFBundleDisplayName" = "Clean Invoice";
+"NSPhotoLibraryUsageDescription" = "Füge dein Logo und Vorher-Nachher-Fotos zu Angeboten und Rechnungen hinzu.";
+"NSUserTrackingUsageDescription" = "Wenn du das erlaubst, siehst du relevantere Werbung und die kostenlose Version bleibt verfügbar.";

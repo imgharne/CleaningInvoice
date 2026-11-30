@@ -1,3 +1,3 @@
-"NSLocationWhenInUseUsageDescription" = "你的位置用于计算你狩猎地点的日出、日落、月亮和太阴时间。";
-"NSPhotoLibraryUsageDescription" = "为你的狩猎日志添加照片。";
-"NSUserTrackingUsageDescription" = "允许后将显示更相关的广告，并让免费预报继续可用。";
+"CFBundleDisplayName" = "Clean Invoice";
+"NSPhotoLibraryUsageDescription" = "在报价和发票中添加你的标志和前后对比照片。";
+"NSUserTrackingUsageDescription" = "允许后将显示更相关的广告，并让免费版保持可用。";
