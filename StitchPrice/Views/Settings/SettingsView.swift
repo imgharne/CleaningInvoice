@@ -42,10 +42,10 @@ struct SettingsView: View {
                 Section {
                     money("Your hourly rate", $store.settings.hourlyRate)
                     percent("Profit on top of cost", $store.settings.profitPercent)
-                    HStack { Text("Retail = wholesale ×"); Spacer(); TextField("2", value: $store.settings.retailMultiplier, format: .number).keyboardType(.decimalPad).multilineTextAlignment(.trailing).frame(width: 70) }
+                    percent("Wholesale (% of retail)", $store.settings.wholesalePercent)
                     money("Packaging per item", $store.settings.defaultPackaging)
                 } header: { Text("Pricing formula") } footer: {
-                    Text("Cost = yarn + extras + packaging + (time × hourly rate). Wholesale = cost + profit. Retail = wholesale × multiplier.")
+                    Text("Cost = yarn + extras + packaging + (time × hourly rate). Price = cost + profit. Wholesale = a % of your price, for shops.")
                 }
                 Section {
                     percent("Etsy fees", $store.settings.etsyPercent)

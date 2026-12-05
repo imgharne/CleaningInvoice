@@ -32,9 +32,9 @@ enum Frequency: String, Codable, CaseIterable, Identifiable {
 // MARK: - Pricing settings
 
 struct PriceSettings: Codable, Equatable {
-    var hourlyRate: Double = 15          // what your time is worth
-    var profitPercent: Double = 20       // added on top of cost → wholesale
-    var retailMultiplier: Double = 2     // wholesale × this → retail
+    var hourlyRate: Double = 12          // what your time is worth
+    var profitPercent: Double = 20       // added on top of cost → retail price
+    var wholesalePercent: Double = 60    // shops pay this % of retail
     var etsyPercent: Double = 9.5        // 6.5% transaction + 3% payment processing
     var etsyFixed: Double = 0.45         // $0.20 listing + $0.25 payment
     var defaultPackaging: Double = 0.5   // tag, bag, label
@@ -126,8 +126,8 @@ struct Item: Codable, Identifiable, Hashable {
     }
     func breakdown(_ s: PriceSettings) -> PriceBreakdown {
         let m = materials(s), l = minutes / 60 * s.hourlyRate
-        let wholesale = ((m + l) * (1 + s.profitPercent / 100)).roundedPrice
-        let retail = (wholesale * s.retailMultiplier).roundedPrice
+        let retail = ((m + l) * (1 + s.profitPercent / 100)).roundedPrice
+        let wholesale = (retail * s.wholesalePercent / 100).roundedPrice
         let sell = customPrice ?? retail
         let etsy = ((sell + s.etsyFixed) / max(0.01, 1 - s.etsyPercent / 100)).roundedPrice
         let hours = max(minutes / 60, 0.01)

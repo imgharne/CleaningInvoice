@@ -231,7 +231,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = StitchPrice/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Stitch Price";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Add your logo and before & after photos to your quotes and invoices.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Add your logo and photos of your work to quotes and items.";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
 				
 				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Allowing this shows you more relevant ads and keeps the free version available.";
@@ -267,7 +267,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = StitchPrice/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Stitch Price";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Add your logo and before & after photos to your quotes and invoices.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Add your logo and photos of your work to quotes and items.";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
 				
 				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Allowing this shows you more relevant ads and keeps the free version available.";
