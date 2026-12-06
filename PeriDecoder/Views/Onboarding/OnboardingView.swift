@@ -169,7 +169,7 @@ enum Quiz {
         ("📅", "Have your periods changed (shorter, longer, heavier, or skipping)?", "Cycle changes"),
         ("🔥", "Do you get sudden waves of heat or sweat at night?", "Hot flashes"),
         ("🌙", "Do you wake up at 3–4 am and can't get back to sleep?", "Sleep"),
-        ("🌫️", "Do you forget words or lose your train of thought?", "Brain fog"),
+        ("🧠", "Do you forget words or lose your train of thought?", "Brain fog"),
         ("😤", "Do you feel anxious, irritable or rage-y more than you used to?", "Mood"),
         ("🦴", "Do your joints ache or feel stiff, especially in the morning?", "Achy joints"),
         ("🪫", "Do you feel exhausted even after a full night's sleep?", "Fatigue"),

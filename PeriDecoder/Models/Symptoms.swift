@@ -54,7 +54,7 @@ enum SymptomLibrary {
                 helps: ["Protect your sleep first", "Gentle daily movement, even a 10-minute walk", "Eat regular meals with protein", "Ask for blood tests: iron, thyroid, vitamin D, B12"],
                 doctor: "Persistent exhaustion deserves blood tests, since thyroid problems and anemia are common at this age.",
                 common: "Very common"),
-        Symptom(id: "brain_fog", name: "Brain fog", emoji: "🌫️", group: .mind,
+        Symptom(id: "brain_fog", name: "Brain fog", emoji: "🧠", group: .mind,
                 why: "Estrogen supports memory and focus in the brain. When it swings, many women notice forgetfulness, losing words, and trouble concentrating. It's usually temporary.",
                 helps: ["Lists, reminders and one task at a time", "Sleep and exercise both improve focus", "Learn something new to keep the brain active", "Reduce alcohol"],
                 doctor: "If memory problems are getting worse quickly or worry you or your family, see a doctor.",
