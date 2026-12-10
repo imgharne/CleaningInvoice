@@ -70,7 +70,7 @@
 "Estimated total" = "Total estimado";
 "Every 2 weeks" = "Cada 2 semanas";
 "Extras" = "Extras";
-"Free accounts keep 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today." = "La cuenta gratis guarda 5 clientes. Hazte Premium para clientes ilimitados o mira un anuncio corto para añadir más hoy.";
+"The free plan keeps 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today." = "La cuenta gratis guarda 5 clientes. Hazte Premium para clientes ilimitados o mira un anuncio corto para añadir más hoy.";
 "Gate code, pets, where the key is…" = "Código de la puerta, mascotas, dónde está la llave…";
 "Go Premium for unlimited quotes and invoices without the watermark, or watch a short ad to create one more." = "Hazte Premium para presupuestos y facturas ilimitados sin marca de agua, o mira un anuncio corto para crear uno más.";
 "HOW TO PAY" = "CÓMO PAGAR";
@@ -215,3 +215,11 @@
 "only %@ / week" = "solo %@ / semana";
 "week" = "semana";
 "year" = "año";
+"Delete my data" = "Eliminar mis datos";
+"Your data" = "Tus datos";
+"Clean Invoice has no account and no server: your business profile, clients and invoices are stored only on this iPhone. Deleting erases all of it permanently. Subscriptions are managed by Apple in Settings › Apple ID › Subscriptions." = "Clean Invoice no tiene cuenta ni servidor: tu perfil, clientes y facturas se guardan solo en este iPhone. Eliminar lo borra todo de forma permanente. Las suscripciones las gestiona Apple en Ajustes › ID de Apple › Suscripciones.";
+"Delete my data?" = "¿Eliminar mis datos?";
+"Delete everything" = "Eliminar todo";
+"Your business profile, logo, prices, clients and all invoices and estimates will be erased from this iPhone." = "Tu perfil, logo, precios, clientes y todas las facturas y presupuestos se borrarán de este iPhone.";
+"This can't be undone" = "No se puede deshacer";
+"All your data will be permanently deleted." = "Todos tus datos se eliminarán de forma permanente.";

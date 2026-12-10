@@ -26,6 +26,18 @@ final class BizStore: ObservableObject {
         loading = false
     }
 
+    /// Permanently erases everything this app stored on the device (business profile, logo, prices, clients, documents, exported PDFs).
+    func deleteAllData() {
+        loading = true
+        business = Business(); pricing = Pricing(); clients = []; documents = []; bonusDocuments = 0
+        loading = false
+        try? FileManager.default.removeItem(at: url)
+        let tmp = FileManager.default.temporaryDirectory
+        (try? FileManager.default.contentsOfDirectory(at: tmp, includingPropertiesForKeys: nil))?.forEach { try? FileManager.default.removeItem(at: $0) }
+        if let id = Bundle.main.bundleIdentifier { UserDefaults.standard.removePersistentDomain(forName: id) }
+        UserDefaults.standard.set(false, forKey: "hasCompletedOnboarding")
+    }
+
     private func save() {
         guard !loading else { return }
         let s = Snapshot(business: business, pricing: pricing, clients: clients, documents: documents, bonus: bonusDocuments)

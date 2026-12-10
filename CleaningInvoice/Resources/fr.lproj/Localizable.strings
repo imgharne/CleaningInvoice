@@ -70,7 +70,7 @@
 "Estimated total" = "Total estimé";
 "Every 2 weeks" = "Toutes les 2 semaines";
 "Extras" = "Extras";
-"Free accounts keep 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today." = "Le compte gratuit garde 5 clients. Passe Premium pour des clients illimités ou regarde une courte pub pour en ajouter aujourd'hui.";
+"The free plan keeps 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today." = "Le compte gratuit garde 5 clients. Passe Premium pour des clients illimités ou regarde une courte pub pour en ajouter aujourd'hui.";
 "Gate code, pets, where the key is…" = "Code du portail, animaux, où est la clé…";
 "Go Premium for unlimited quotes and invoices without the watermark, or watch a short ad to create one more." = "Passe Premium pour des devis et factures illimités sans filigrane, ou regarde une courte pub pour en créer un de plus.";
 "HOW TO PAY" = "MODE DE PAIEMENT";
@@ -215,3 +215,11 @@
 "only %@ / week" = "seulement %@ / semaine";
 "week" = "semaine";
 "year" = "an";
+"Delete my data" = "Supprimer mes données";
+"Your data" = "Tes données";
+"Clean Invoice has no account and no server: your business profile, clients and invoices are stored only on this iPhone. Deleting erases all of it permanently. Subscriptions are managed by Apple in Settings › Apple ID › Subscriptions." = "Clean Invoice n'a ni compte ni serveur : ton profil, tes clients et tes factures sont stockés uniquement sur cet iPhone. La suppression efface tout définitivement. Les abonnements sont gérés par Apple dans Réglages › Identifiant Apple › Abonnements.";
+"Delete my data?" = "Supprimer mes données ?";
+"Delete everything" = "Tout supprimer";
+"Your business profile, logo, prices, clients and all invoices and estimates will be erased from this iPhone." = "Ton profil, ton logo, tes tarifs, tes clients et toutes tes factures et devis seront effacés de cet iPhone.";
+"This can't be undone" = "C'est irréversible";
+"All your data will be permanently deleted." = "Toutes tes données seront définitivement supprimées.";

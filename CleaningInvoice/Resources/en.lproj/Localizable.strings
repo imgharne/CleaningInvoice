@@ -70,7 +70,7 @@
 "Estimated total" = "Estimated total";
 "Every 2 weeks" = "Every 2 weeks";
 "Extras" = "Extras";
-"Free accounts keep 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today." = "Free accounts keep 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today.";
+"The free plan keeps 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today." = "The free plan keeps 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today.";
 "Gate code, pets, where the key is…" = "Gate code, pets, where the key is…";
 "Go Premium for unlimited quotes and invoices without the watermark, or watch a short ad to create one more." = "Go Premium for unlimited quotes and invoices without the watermark, or watch a short ad to create one more.";
 "HOW TO PAY" = "HOW TO PAY";
@@ -220,3 +220,11 @@
 "only %@ / week" = "only %@ / week";
 "week" = "week";
 "year" = "year";
+"Delete my data" = "Delete my data";
+"Your data" = "Your data";
+"Clean Invoice has no account and no server: your business profile, clients and invoices are stored only on this iPhone. Deleting erases all of it permanently. Subscriptions are managed by Apple in Settings › Apple ID › Subscriptions." = "Clean Invoice has no account and no server: your business profile, clients and invoices are stored only on this iPhone. Deleting erases all of it permanently. Subscriptions are managed by Apple in Settings › Apple ID › Subscriptions.";
+"Delete my data?" = "Delete my data?";
+"Delete everything" = "Delete everything";
+"Your business profile, logo, prices, clients and all invoices and estimates will be erased from this iPhone." = "Your business profile, logo, prices, clients and all invoices and estimates will be erased from this iPhone.";
+"This can't be undone" = "This can't be undone";
+"All your data will be permanently deleted." = "All your data will be permanently deleted.";

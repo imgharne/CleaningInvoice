@@ -6,6 +6,8 @@ struct SettingsView: View {
     @EnvironmentObject var gate: Gate
     @EnvironmentObject var purchases: PurchaseManager
     @State private var logoItem: PhotosPickerItem?
+    @State private var confirmDelete = false
+    @State private var confirmDelete2 = false
 
     var body: some View {
         NavigationStack {
@@ -77,11 +79,25 @@ struct SettingsView: View {
                         Link("Rate Clean Invoice", destination: u)
                     }
                 }
+                Section {
+                    Button(role: .destructive) { confirmDelete = true } label: {
+                        Label("Delete my data", systemImage: "trash")
+                    }
+                } header: { Text("Your data") } footer: {
+                    Text("Clean Invoice has no account and no server: your business profile, clients and invoices are stored only on this iPhone. Deleting erases all of it permanently. Subscriptions are managed by Apple in Settings › Apple ID › Subscriptions.")
+                }
                 #if DEBUG
                 Section("Debug") { Button("Toggle premium") { purchases.debugTogglePremium() }; Button("Load demo data") { store.loadDemo() } }
                 #endif
             }
             .navigationTitle("Settings")
+            .confirmationDialog("Delete my data?", isPresented: $confirmDelete, titleVisibility: .visible) {
+                Button("Delete everything", role: .destructive) { confirmDelete2 = true }
+            } message: { Text("Your business profile, logo, prices, clients and all invoices and estimates will be erased from this iPhone.") }
+            .alert("This can't be undone", isPresented: $confirmDelete2) {
+                Button("Cancel", role: .cancel) {}
+                Button("Delete", role: .destructive) { store.deleteAllData() }
+            } message: { Text("All your data will be permanently deleted.") }
             .onChange(of: logoItem) { _, it in
                 Task {
                     if let d = try? await it?.loadTransferable(type: Data.self), let img = UIImage(data: d) {

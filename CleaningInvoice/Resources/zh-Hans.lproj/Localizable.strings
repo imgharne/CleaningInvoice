@@ -70,7 +70,7 @@
 "Estimated total" = "预估总额";
 "Every 2 weeks" = "每 2 周";
 "Extras" = "附加项";
-"Free accounts keep 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today." = "免费账户可保存 5 位客户。升级高级版享无限客户，或观看短广告今天添加更多。";
+"The free plan keeps 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today." = "免费账户可保存 5 位客户。升级高级版享无限客户，或观看短广告今天添加更多。";
 "Gate code, pets, where the key is…" = "门禁密码、宠物、钥匙位置…";
 "Go Premium for unlimited quotes and invoices without the watermark, or watch a short ad to create one more." = "升级高级版，无限报价和发票且无水印；或观看短广告再创建一份。";
 "HOW TO PAY" = "付款方式";
@@ -215,3 +215,11 @@
 "only %@ / week" = "每周仅 %@";
 "week" = "周";
 "year" = "年";
+"Delete my data" = "删除我的数据";
+"Your data" = "你的数据";
+"Clean Invoice has no account and no server: your business profile, clients and invoices are stored only on this iPhone. Deleting erases all of it permanently. Subscriptions are managed by Apple in Settings › Apple ID › Subscriptions." = "Clean Invoice 没有账户，也没有服务器：你的商家资料、客户和发票只保存在这台 iPhone 上。删除将永久清除全部内容。订阅由 Apple 在“设置 › Apple ID › 订阅”中管理。";
+"Delete my data?" = "删除我的数据？";
+"Delete everything" = "全部删除";
+"Your business profile, logo, prices, clients and all invoices and estimates will be erased from this iPhone." = "你的商家资料、标志、价格、客户以及所有发票和报价将从这台 iPhone 上清除。";
+"This can't be undone" = "此操作无法撤销";
+"All your data will be permanently deleted." = "你的所有数据将被永久删除。";

@@ -70,7 +70,7 @@
 "Estimated total" = "Болжамды жиыны";
 "Every 2 weeks" = "2 апта сайын";
 "Extras" = "Қосымшалар";
-"Free accounts keep 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today." = "Тегін нұсқада 5 клиент сақталады. Шексіз клиент үшін Premium алыңыз немесе бүгін тағы қосу үшін қысқа жарнама көріңіз.";
+"The free plan keeps 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today." = "Тегін нұсқада 5 клиент сақталады. Шексіз клиент үшін Premium алыңыз немесе бүгін тағы қосу үшін қысқа жарнама көріңіз.";
 "Gate code, pets, where the key is…" = "Қақпа коды, үй жануарлары, кілт қайда…";
 "Go Premium for unlimited quotes and invoices without the watermark, or watch a short ad to create one more." = "Су таңбасыз шексіз ұсыныс пен шот үшін Premium алыңыз немесе тағы біреуін жасау үшін қысқа жарнама көріңіз.";
 "HOW TO PAY" = "ҚАЛАЙ ТӨЛЕУ";
@@ -215,3 +215,11 @@
 "only %@ / week" = "аптасына небәрі %@";
 "week" = "апта";
 "year" = "жыл";
+"Delete my data" = "Деректерімді жою";
+"Your data" = "Деректеріңіз";
+"Clean Invoice has no account and no server: your business profile, clients and invoices are stored only on this iPhone. Deleting erases all of it permanently. Subscriptions are managed by Apple in Settings › Apple ID › Subscriptions." = "Clean Invoice-та тіркелгі де, сервер де жоқ: профиль, клиенттер мен шоттар тек осы iPhone-да сақталады. Жою бәрін біржола өшіреді. Жазылымдарды Apple басқарады: Параметрлер › Apple ID › Жазылымдар.";
+"Delete my data?" = "Деректерімді жою керек пе?";
+"Delete everything" = "Бәрін жою";
+"Your business profile, logo, prices, clients and all invoices and estimates will be erased from this iPhone." = "Профиль, логотип, бағалар, клиенттер және барлық шоттар мен сметалар осы iPhone-нан өшіріледі.";
+"This can't be undone" = "Мұны қайтару мүмкін емес";
+"All your data will be permanently deleted." = "Барлық деректеріңіз біржола жойылады.";

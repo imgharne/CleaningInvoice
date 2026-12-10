@@ -70,7 +70,7 @@
 "Estimated total" = "Орієнтовна сума";
 "Every 2 weeks" = "Раз на 2 тижні";
 "Extras" = "Дод. послуги";
-"Free accounts keep 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today." = "Безкоштовно можна зберігати 5 клієнтів. Оформіть Premium для необмеженої кількості або перегляньте коротку рекламу, щоб додати ще сьогодні.";
+"The free plan keeps 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today." = "Безкоштовно можна зберігати 5 клієнтів. Оформіть Premium для необмеженої кількості або перегляньте коротку рекламу, щоб додати ще сьогодні.";
 "Gate code, pets, where the key is…" = "Код воріт, тварини, де ключ…";
 "Go Premium for unlimited quotes and invoices without the watermark, or watch a short ad to create one more." = "Оформіть Premium для необмежених кошторисів і рахунків без водяного знака або перегляньте коротку рекламу, щоб створити ще один.";
 "HOW TO PAY" = "ЯК ОПЛАТИТИ";
@@ -215,3 +215,11 @@
 "only %@ / week" = "лише %@ / тиж.";
 "week" = "тиж.";
 "year" = "рік";
+"Delete my data" = "Видалити мої дані";
+"Your data" = "Ваші дані";
+"Clean Invoice has no account and no server: your business profile, clients and invoices are stored only on this iPhone. Deleting erases all of it permanently. Subscriptions are managed by Apple in Settings › Apple ID › Subscriptions." = "У Clean Invoice немає облікового запису та сервера: профіль, клієнти й рахунки зберігаються лише на цьому iPhone. Видалення стирає все назавжди. Підписками керує Apple: Параметри › Apple ID › Підписки.";
+"Delete my data?" = "Видалити мої дані?";
+"Delete everything" = "Видалити все";
+"Your business profile, logo, prices, clients and all invoices and estimates will be erased from this iPhone." = "Профіль, логотип, ціни, клієнти й усі рахунки та кошториси буде стерто з цього iPhone.";
+"This can't be undone" = "Це не можна скасувати";
+"All your data will be permanently deleted." = "Усі ваші дані буде видалено назавжди.";

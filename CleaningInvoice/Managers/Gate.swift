@@ -72,7 +72,7 @@ struct UnlockSheet: View {
     private var info: (String, LocalizedStringKey, LocalizedStringKey, LocalizedStringKey) {
         switch kind {
         case .document: return ("doc.badge.plus", "You've used your free documents", "Go Premium for unlimited quotes and invoices without the watermark, or watch a short ad to create one more.", "Watch an ad: +1 document")
-        case .client: return ("person.badge.plus", "Add more clients", "Free accounts keep 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today.", "Watch an ad to unlock today")
+        case .client: return ("person.badge.plus", "Add more clients", "The free plan keeps 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today.", "Watch an ad to unlock today")
         case .photos: return ("camera.fill", "Before & after photos", "Add photos to your invoices to show your work. Go Premium, or watch a short ad to use it today.", "Watch an ad to unlock today")
         case .recurring: return ("repeat", "Recurring invoices", "Create the next invoice for a regular client in one tap. Go Premium, or watch a short ad to use it today.", "Watch an ad to unlock today")
         }

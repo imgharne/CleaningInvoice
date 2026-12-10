@@ -70,7 +70,7 @@
 "Estimated total" = "Geschätzter Gesamtbetrag";
 "Every 2 weeks" = "Alle 2 Wochen";
 "Extras" = "Extras";
-"Free accounts keep 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today." = "Kostenlos sind 5 Kunden möglich. Hol dir Premium für unbegrenzte Kunden oder sieh dir eine kurze Werbung an, um heute mehr hinzuzufügen.";
+"The free plan keeps 5 clients. Go Premium for unlimited clients, or watch a short ad to add more today." = "Kostenlos sind 5 Kunden möglich. Hol dir Premium für unbegrenzte Kunden oder sieh dir eine kurze Werbung an, um heute mehr hinzuzufügen.";
 "Gate code, pets, where the key is…" = "Torcode, Haustiere, wo der Schlüssel liegt…";
 "Go Premium for unlimited quotes and invoices without the watermark, or watch a short ad to create one more." = "Hol dir Premium für unbegrenzte Angebote und Rechnungen ohne Wasserzeichen oder sieh dir eine kurze Werbung an, um ein weiteres zu erstellen.";
 "HOW TO PAY" = "ZAHLUNGSWEISE";
@@ -215,3 +215,11 @@
 "only %@ / week" = "nur %@ / Woche";
 "week" = "Woche";
 "year" = "Jahr";
+"Delete my data" = "Meine Daten löschen";
+"Your data" = "Deine Daten";
+"Clean Invoice has no account and no server: your business profile, clients and invoices are stored only on this iPhone. Deleting erases all of it permanently. Subscriptions are managed by Apple in Settings › Apple ID › Subscriptions." = "Clean Invoice hat kein Konto und keinen Server: Firmenprofil, Kunden und Rechnungen sind nur auf diesem iPhone gespeichert. Löschen entfernt alles dauerhaft. Abos verwaltet Apple unter Einstellungen › Apple-ID › Abonnements.";
+"Delete my data?" = "Meine Daten löschen?";
+"Delete everything" = "Alles löschen";
+"Your business profile, logo, prices, clients and all invoices and estimates will be erased from this iPhone." = "Firmenprofil, Logo, Preise, Kunden sowie alle Rechnungen und Angebote werden von diesem iPhone gelöscht.";
+"This can't be undone" = "Das kann nicht rückgängig gemacht werden";
+"All your data will be permanently deleted." = "Alle deine Daten werden dauerhaft gelöscht.";
